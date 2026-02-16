@@ -1,30 +1,16 @@
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import RippleButton from "./RippleButton";
+import TechBackground from "./TechBackground";
 
 const Hero = () => {
   return (
-    <section className="relative flex min-h-screen items-center justify-center overflow-hidden">
-      {/* Animated grid background */}
-      <div className="pointer-events-none absolute inset-0">
-        <div
-          className="animate-grid absolute inset-0 opacity-[0.03]"
-          style={{
-            backgroundImage:
-              "linear-gradient(hsl(var(--foreground)) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px)",
-            backgroundSize: "40px 40px",
-          }}
-        />
-        <div
-          className="animate-gradient absolute inset-0"
-          style={{
-            background:
-              "radial-gradient(ellipse at 50% 50%, hsl(153 100% 50% / 0.06) 0%, transparent 60%)",
-          }}
-        />
-      </div>
+    <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-[#08080c]">
+      {/* Layer 0: Sensory Flow Background */}
+      <TechBackground />
 
-      <div className="relative z-10 mx-auto max-w-4xl px-4 text-center">
+      {/* Layer 1: UI Content */}
+      <div className="relative z-20 mx-auto max-w-4xl px-4 text-center">
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -38,7 +24,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.4 }}
-          className="mb-2 text-4xl font-extrabold leading-[1.1] tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl"
+          className="mb-2 text-3xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl md:text-6xl"
         >
           Você não precisa
           <br />
@@ -49,7 +35,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.6 }}
-          className="mb-8 text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl md:text-6xl lg:text-7xl"
+          className="mb-8 text-3xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl md:text-6xl"
         >
           <span className="text-gradient-neon">Precisa de Estrutura de Intenção.</span>
         </motion.h2>
@@ -58,7 +44,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.8 }}
-          className="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-dim sm:text-lg md:text-xl"
+          className="mx-auto mb-10 max-w-2xl text-sm leading-relaxed text-dim sm:text-lg font-medium"
         >
           O sistema que usa posicionamento, automação e dados para transformar marketing em receita previsível — sem depender do talento do vendedor.
         </motion.p>
@@ -71,13 +57,13 @@ const Hero = () => {
         >
           <RippleButton
             href="https://instagram.com/ucasrosa"
-            className="btn-neon-lg animate-pulse-glow"
+            className="btn-neon animate-pulse-glow flex items-center gap-2 sm:px-8 sm:py-4 sm:text-lg relative"
           >
-            Agendar Diagnóstico Técnico →
+            Agendar Diagnóstico Técnico
           </RippleButton>
 
           <p className="text-xs text-dimmer">
-            15 minutos • Sem compromisso • Vagas limitadas
+            15 minutos • 5/8 Vagas Preenchidas
           </p>
         </motion.div>
 

@@ -1,42 +1,41 @@
+import { XCircle } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 import TiltCard from "./TiltCard";
 
 const problems = [
   {
-    icon: "❌",
-    title: "Você investe em tráfego",
-    text: "mas não consegue prever quantas vendas vai fechar",
+    icon: <XCircle className="h-8 w-8 text-destructive" />,
+    text: "Você investe em tráfego mas não consegue prever quantas vendas vai fechar",
   },
   {
-    icon: "❌",
-    title: "Taxa de comparecimento",
-    text: "está abaixo de 50% e você não sabe por quê",
+    icon: <XCircle className="h-8 w-8 text-destructive" />,
+    text: "Taxa de comparecimento está abaixo de 50% e você não sabe por quê",
   },
   {
-    icon: "❌",
-    title: "Marketing gera volume",
-    text: "mas comercial reclama da qualidade do lead",
+    icon: <XCircle className="h-8 w-8 text-destructive" />,
+    text: "Marketing gera volume mas comercial reclama da qualidade do lead",
   },
 ];
 
 const ProblemSection = () => (
   <section id="problema" className="section-padding bg-background">
-    <div className="mx-auto max-w-6xl">
+    <div className="mx-auto max-w-7xl">
       <AnimatedSection className="mb-16 text-center">
         <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl">
-          Por que seu marketing não gera vendas previsíveis?
+          Você reconhece esses sinais?
         </h2>
       </AnimatedSection>
 
-      <div className="mb-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mb-12 grid gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {problems.map((p, i) => (
           <AnimatedSection key={i} delay={i * 0.15}>
-            <TiltCard className="glass group h-full cursor-default rounded-xl p-8 hover:border-primary/50 hover:glow-neon">
-              <span className="mb-4 inline-block text-3xl transition-transform duration-300 group-hover:animate-[shake_0.5s_ease-in-out]">
+            <TiltCard className="glass group h-full cursor-default rounded-xl p-6 sm:p-8 hover:border-primary/50 hover:glow-neon flex flex-col items-start text-left">
+              <span className="mb-4 inline-block transition-transform duration-300 group-hover:animate-[shake_0.5s_ease-in-out]">
                 {p.icon}
               </span>
-              <h3 className="mb-2 text-lg font-semibold text-foreground">{p.title}</h3>
-              <p className="text-sm leading-relaxed text-dim">{p.text}</p>
+              <p className="text-base sm:text-lg font-medium leading-relaxed text-foreground/90">
+                {p.text}
+              </p>
             </TiltCard>
           </AnimatedSection>
         ))}

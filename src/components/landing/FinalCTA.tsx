@@ -1,96 +1,85 @@
-import AnimatedSection from "./AnimatedSection";
+import { ArrowRight, Check } from "lucide-react";
 import RippleButton from "./RippleButton";
-import { Check } from "lucide-react";
+import AnimatedSection from "./AnimatedSection";
 
-const steps = [
-  { num: "1️⃣", text: "Análise rápida: CAC atual, taxa de comparecimento, onde está o vazamento" },
-  { num: "2️⃣", text: "Diagnóstico: problema no posicionamento, automação ou integração comercial?" },
-  { num: "3️⃣", text: "Plano técnico (se houver fit): o que construir para tornar vendas previsíveis" },
-];
+const FinalCTA = () => {
+  return (
+    <section className="section-padding relative overflow-hidden bg-background">
+      {/* Background Glow */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl pointer-events-none" />
 
-const checks = [
-  "Sem compromisso",
-  "Sem pegadinha",
-  "Se não houver fit, te direciono pra quem pode ajudar",
-];
+      <div className="relative z-10 mx-auto max-w-5xl text-center">
+        <AnimatedSection>
+          <p className="mb-4 text-sm font-bold tracking-[0.2em] text-primary uppercase">
+            Última Etapa
+          </p>
+          <h2 className="mb-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl">
+            DIAGNÓSTICO TÉCNICO
+          </h2>
+          <p className="mb-12 text-muted-foreground font-medium">
+            (Não é pra todo mundo)
+          </p>
+        </AnimatedSection>
 
-const FinalCTA = () => (
-  <section className="section-padding relative overflow-hidden bg-background">
-    {/* Animated glow */}
-    <div
-      className="pointer-events-none absolute inset-0 animate-gradient"
-      style={{
-        background:
-          "radial-gradient(ellipse at 50% 50%, hsl(153 100% 50% / 0.06) 0%, transparent 50%)",
-        backgroundSize: "200% 200%",
-      }}
-    />
+        <div className="w-full h-px bg-border/50 max-w-xs mx-auto mb-12" />
 
-    <div className="relative mx-auto max-w-3xl text-center">
-      <AnimatedSection>
-        <span className="mb-6 inline-block animate-pulse-glow rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-primary">
-          Última Etapa
-        </span>
-      </AnimatedSection>
-
-      <AnimatedSection delay={0.1}>
-        <h2 className="mb-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
-          <span className="text-gradient-neon">DIAGNÓSTICO TÉCNICO</span>
-        </h2>
-        <p className="mb-10 text-lg text-dim">
-          15 minutos que podem mudar como você escala vendas
-        </p>
-      </AnimatedSection>
-
-      <AnimatedSection delay={0.2}>
-        <div className="glass mb-10 rounded-2xl border border-primary/20 p-6 text-left sm:p-8">
-          <h3 className="mb-6 text-center text-lg font-semibold text-foreground">
-            O que vai acontecer:
+        <AnimatedSection delay={0.1}>
+          <h3 className="text-xl font-bold mb-8 text-foreground/90 tracking-wide">
+            EM 15 MINUTOS VOCÊ VAI DESCOBRIR:
           </h3>
-          <div className="space-y-4">
-            {steps.map((s, i) => (
-              <AnimatedSection key={i} delay={0.3 + i * 0.1}>
-                <div className="flex gap-3 text-sm text-dim sm:text-base">
-                  <span className="shrink-0 text-lg">{s.num}</span>
-                  <span className="leading-relaxed">{s.text}</span>
-                </div>
-              </AnimatedSection>
+
+          <ul className="space-y-6 text-left max-w-xl mx-auto mb-12">
+            {[
+              "Quanto dinheiro você está queimando em tráfego mal estruturado",
+              "Por que seus leads não comparecem ou não fecham",
+              "Qual peça da estrutura está sabotando sua conversão"
+            ].map((item, i) => (
+              <li key={i} className="flex items-start gap-4">
+                <Check className="w-6 h-6 text-primary shrink-0 mt-0.5" />
+                <span className="text-lg text-foreground/80">{item}</span>
+              </li>
             ))}
+          </ul>
+        </AnimatedSection>
+
+        <div className="w-full h-px bg-border/50 max-w-xs mx-auto mb-12" />
+
+        <AnimatedSection delay={0.2}>
+          <p className="text-lg leading-relaxed text-muted-foreground max-w-2xl mx-auto mb-12">
+            Se fizer sentido trabalharmos juntos, você sai com um plano técnico do que construir para escalar vendas com previsibilidade nos próximos 60-90 dias.
+          </p>
+
+          <RippleButton
+            href="https://instagram.com/ucasrosa"
+            className="btn-neon-lg animate-pulse-glow flex items-center justify-center gap-2 w-full sm:w-auto mx-auto mb-12"
+          >
+            Quero Meu Diagnóstico
+          </RippleButton>
+        </AnimatedSection>
+
+        <div className="w-full h-px bg-border/50 max-w-xs mx-auto mb-12" />
+
+        <AnimatedSection delay={0.3}>
+          <div className="bg-card/30 border border-border/50 rounded-xl p-8 max-w-2xl mx-auto backdrop-blur-sm">
+            <h4 className="text-sm font-bold tracking-widest text-muted-foreground uppercase mb-6">
+              CRITÉRIOS DE ACEITE
+            </h4>
+            <ul className="space-y-3 text-sm text-foreground/70 mb-8">
+              <li>• Fatura mínimo 50k/mês</li>
+              <li>• Investe pelo menos 5k/mês em tráfego pago</li>
+              <li>• Quer previsibilidade, não promessa mágica</li>
+            </ul>
+
+            <div className="text-xs text-muted-foreground/60 space-y-1">
+              <p>5/8 Vagas Preenchidas</p>
+              <p>Sem pitch forçado</p>
+              <p>Se não houver fit, te indico quem pode ajudar melhor</p>
+            </div>
           </div>
-
-          <AnimatedSection delay={0.6}>
-            <p className="mt-6 text-center text-sm italic" style={{ color: "hsl(45 100% 60%)" }}>
-              ⚠️ Isso é diagnóstico técnico, não call motivacional.
-            </p>
-          </AnimatedSection>
-        </div>
-      </AnimatedSection>
-
-      <AnimatedSection delay={0.4}>
-        <RippleButton
-          href="https://instagram.com/ucasrosa"
-          className="btn-neon-lg animate-pulse-glow"
-        >
-          Agendar Diagnóstico Agora →
-        </RippleButton>
-
-        <div className="mt-6 space-y-1 text-sm text-dimmer">
-          <p>Vagas limitadas — 8 diagnósticos/semana</p>
-          <p>Priorizamos empresas que investem 5k+/mês em tráfego</p>
-        </div>
-
-        <div className="mt-8 flex flex-col items-center gap-2 sm:flex-row sm:justify-center sm:gap-6">
-          {checks.map((c, i) => (
-            <AnimatedSection key={i} delay={0.5 + i * 0.1}>
-              <span className="flex items-center gap-2 text-sm text-dim">
-                <Check className="h-4 w-4 text-primary" /> {c}
-              </span>
-            </AnimatedSection>
-          ))}
-        </div>
-      </AnimatedSection>
-    </div>
-  </section>
-);
+        </AnimatedSection>
+      </div>
+    </section>
+  );
+};
 
 export default FinalCTA;
