@@ -30,26 +30,28 @@ const pillars = [
 ];
 
 const PillarsSection = () => (
-  <section className="section-padding bg-background pt-0"> {/* Removed top padding to merge visually with Solution */}
+  <section className="section-padding bg-[#050a14] pt-0"> {/* Unified background with Hero/Solution */}
     <div className="mx-auto max-w-7xl px-4">
-      <div className="w-full h-px bg-border/50 max-w-xs mx-auto mb-16" />
+      <div className="w-full h-px bg-cyan-500/10 max-w-xs mx-auto mb-20" />
 
-      <AnimatedSection className="mb-16 text-center">
-        <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl uppercase">
+      <AnimatedSection className="mb-12 lg:mb-20 text-center">
+        <h2 className="text-2xl sm:text-5xl font-black tracking-[0.1em] lg:tracking-[0.2em] text-white uppercase">
           OS 4 PILARES
         </h2>
       </AnimatedSection>
 
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-6 sm:gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {pillars.map((p, i) => (
           <AnimatedSection key={i} delay={i * 0.1}>
-            <TiltCard className="glass group relative h-full cursor-default overflow-hidden rounded-xl p-6 sm:p-8 hover:border-primary/50 hover:glow-neon flex flex-col">
-              <span className="pointer-events-none absolute right-4 top-2 select-none text-[4rem] font-black leading-none text-foreground/[0.03]">
+            <TiltCard className="bg-cyan-950/10 border border-white/5 group relative h-full cursor-default overflow-hidden rounded-2xl p-8 sm:p-10 hover:border-cyan-500/40 hover:shadow-[0_0_30px_rgba(6,182,212,0.1)] transition-all flex flex-col">
+              <span className="pointer-events-none absolute right-6 top-4 select-none text-[5rem] font-black leading-none text-white/[0.03]">
                 {p.num}
               </span>
-              <span className="mb-6 inline-block p-3 rounded-lg bg-primary/10 text-primary">{p.icon}</span>
-              <h3 className="mb-3 text-lg font-bold text-foreground uppercase tracking-wide">{p.title}</h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">{p.text}</p>
+              <span className="mb-8 inline-block p-4 rounded-2xl bg-cyan-500/10 text-cyan-400 group-hover:scale-110 transition-transform">
+                {p.icon}
+              </span>
+              <h3 className="mb-4 text-lg font-black text-white uppercase tracking-wider leading-tight">{p.title}</h3>
+              <p className="text-sm leading-relaxed text-blue-100/60 font-medium">{p.text}</p>
             </TiltCard>
           </AnimatedSection>
         ))}

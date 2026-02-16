@@ -42,8 +42,8 @@ const ProblemSection = () => (
       </div>
 
       <AnimatedSection className="text-center" delay={0.3}>
-        <p className="mx-auto max-w-3xl text-xl italic leading-relaxed text-dim sm:text-2xl">
-          <span className="text-gradient-neon font-medium">
+        <p className="mx-auto max-w-3xl text-xl italic leading-relaxed text-blue-100/70 sm:text-2xl">
+          <span className="text-cyan-500 font-bold uppercase tracking-widest">
             "Isso acontece porque você construiu marketing para gerar atenção — não intenção."
           </span>
         </p>

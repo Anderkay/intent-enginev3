@@ -7,31 +7,31 @@ const SolutionSection = () => (
     <div
       className="pointer-events-none absolute inset-0"
       style={{
-        background: "radial-gradient(ellipse at 50% 40%, hsl(153 100% 50% / 0.04) 0%, transparent 60%)",
+        background: "radial-gradient(ellipse at 50% 40%, hsl(197 100% 50% / 0.05) 0%, transparent 60%)",
       }}
     />
 
     <div className="relative mx-auto max-w-7xl px-4 text-center">
       <AnimatedSection>
-        <span className="mb-6 inline-block animate-pulse-glow rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-primary">
+        <span className="mb-6 inline-block rounded-full border border-cyan-500/30 bg-cyan-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-cyan-400">
           A Solução
         </span>
       </AnimatedSection>
 
       <AnimatedSection delay={0.1}>
-        <h2 className="mb-6 text-4xl font-extrabold tracking-tight sm:text-5xl md:text-6xl">
-          <span className="text-gradient-neon">ESTRUTURA DE INTENÇÃO</span>
+        <h2 className="mb-6 text-3xl sm:text-5xl md:text-7xl font-black tracking-tight">
+          <span className="text-cyan-500 uppercase">ESTRUTURA DE INTENÇÃO</span>
         </h2>
-        <p className="mx-auto max-w-3xl text-lg text-dim sm:text-xl mb-16">
+        <p className="mx-auto max-w-3xl text-sm sm:text-lg lg:text-xl text-blue-100/70 mb-16 font-medium px-4">
           O que separa empresas que escalam vendas de forma previsível daquelas que dependem de "mês bom" e "mês ruim".
         </p>
       </AnimatedSection>
 
-      <div className="w-full h-px bg-border/50 max-w-xs mx-auto mb-16" />
+      <div className="w-full h-px bg-cyan-500/20 max-w-xs mx-auto mb-16" />
 
       {/* IMAGINE ISSO */}
       <AnimatedSection delay={0.2}>
-        <h3 className="text-xl font-bold mb-10 text-foreground/90 tracking-wide uppercase">
+        <h3 className="text-xl font-black mb-10 text-white tracking-[0.2em] uppercase">
           IMAGINE ISSO:
         </h3>
 
@@ -42,9 +42,9 @@ const SolutionSection = () => (
             "Comercial para de reclamar da qualidade",
             "Você escala com confiança, não com medo"
           ].map((item, i) => (
-            <div key={i} className="flex items-start gap-4 p-4 rounded-xl hover:bg-card/30 transition-colors border border-transparent hover:border-primary/10">
-              <Check className="w-6 h-6 text-primary shrink-0 mt-0.5" />
-              <span className="text-lg text-foreground/80">{item}</span>
+            <div key={i} className="flex items-start gap-4 p-5 rounded-2xl bg-cyan-950/20 border border-white/5 hover:border-cyan-500/30 transition-all group">
+              <Check className="w-6 h-6 text-cyan-500 shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
+              <span className="text-lg text-blue-100/90 font-medium">{item}</span>
             </div>
           ))}
         </div>
