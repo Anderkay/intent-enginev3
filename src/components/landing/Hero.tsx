@@ -70,7 +70,7 @@ const Hero = () => {
           className="flex flex-col items-center gap-4"
         >
           <RippleButton
-            href="https://instagram.com/lucasrosa"
+            href="https://instagram.com/ucasrosa"
             className="btn-neon-lg animate-pulse-glow"
           >
             Agendar Diagnóstico Técnico →

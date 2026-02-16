@@ -11,13 +11,13 @@ const Footer = () => (
       Especialista em tecnologia aplicada a marketing orientado para vendas.
     </p>
     <a
-      href="https://instagram.com/lucasrosa"
+      href="https://instagram.com/ucasrosa"
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center gap-2 text-sm text-dim transition-colors duration-300 hover:text-primary"
     >
       <Instagram className="h-4 w-4" />
-      @lucasrosa
+      @ucasrosa
     </a>
     <p className="mt-8 text-xs text-dimmer">
       © 2025 Lucas Rosa. Estrutura de Intenção™
